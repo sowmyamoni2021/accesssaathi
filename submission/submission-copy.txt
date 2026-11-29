@@ -37,6 +37,6 @@ OPTIONAL LIVE LINK
 https://accesssaathi-bharat.sowmyamoni.chatgpt.site/
 
 REQUIRED LINKS STILL TO ADD
-Public GitHub repository: pending
+Public GitHub repository: https://github.com/sowmyamoni2021/accesssaathi
 YouTube demo (public/unlisted, <=3 minutes): pending
 Pitch PDF: AccessSaathi-visual-pitch.pdf
