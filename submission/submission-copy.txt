@@ -1,0 +1,42 @@
+PROJECT NAME
+AccessSaathi
+
+THEME
+Everyday access for all
+
+ONE-SENTENCE DESCRIPTION
+A multilingual voice-led companion that helps blind and low-vision Indians understand an electricity bill and prepare a request for family assistance.
+
+PROBLEM AND SOLUTION
+Everyday bills can be difficult to read and interpret independently. AccessSaathi answers a spoken question about the amount, deadline or next step, reads the answer aloud in the selected or detected language, and helps the user prepare a call or SMS to a configured family contact.
+
+CORE DEMONSTRATION
+Load a fictional electricity bill. Use the real Wispr Flow control to ask how much is due and by when. Hear the Tamil answer: INR 840, due 5 December 2026. Ask Ravi, the user's son, to help pay. AccessSaathi offers a call or SMS. Choose SMS and review a prepared message with the amount, deadline and a link to the fictional sample PDF. A compatible phone opens its composer; the user confirms sending.
+
+USERS
+Blind and low-vision Tamil- and Hindi-speaking adults who need everyday paperwork explained. The proposed first cohort is five Tamil speakers, followed by five Hindi speakers. Recruitment and user validation have not yet occurred.
+
+DEPENDENCIES
+Wispr Flow is external, user-installed voice input; no embedded Wispr SDK or microphone capture is claimed. Browser/device speech synthesis reads the answer. Optional OpenAI Responses API document understanding runs server-side. No Sarvam integration is required. Hindi, Tamil and English fictional samples work without API keys and use authored replies. Custom documents require an optional server-side OpenAI key. Matching device voices and a compatible phone are needed for speech and phone handoffs.
+
+IF SERVICES FAIL OR BECOME COSTLY
+Without OpenAI, clearly labeled sample flows still work. Limit custom-document size and usage to control AI cost. If Wispr Flow is unavailable, voice input is unavailable; typed input remains. If a device voice fails, captions and playback error/retry remain. If the public host is unavailable, run the Docker package locally.
+
+STARTUP
+From the repository root: docker compose up --build
+Open http://localhost:3000
+No .env file or API key is required. Docker startup and no-key main-screen access were verified on Apple silicon.
+
+LAUNCH PLAN
+Approach a low-vision group or rehabilitation centre to recruit five consenting Tamil speakers. Test independent completion, critical amount/date errors, setup assistance, latency and cost per successful task. Revise the flow, recruit five Hindi speakers through opt-in referrals, and expand languages after voice and comprehension checks.
+
+VALIDATION AND LIMITS
+32 automated tests passed. Docker build/start and no-key main-screen access passed. Tamil sample answers and browser speech events were checked on a computer. A completed real-phone SMS/dialer recording, screen-reader audit and user pilot are still required. No payment, guaranteed message delivery, customer traction or dialect coverage is claimed.
+
+OPTIONAL LIVE LINK
+https://accesssaathi-bharat.sowmyamoni.chatgpt.site/
+
+REQUIRED LINKS STILL TO ADD
+Public GitHub repository: pending
+YouTube demo (public/unlisted, <=3 minutes): pending
+Pitch PDF: AccessSaathi-visual-pitch.pdf

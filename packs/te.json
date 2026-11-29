@@ -1,0 +1,379 @@
+{
+  "code": "te",
+  "name": "తెలుగు",
+  "speechLocale": "te-IN",
+  "status": "beta",
+  "validation": "Authored starter phrases; native-speaker and dialect evaluation pending.",
+  "commands": {
+    "yes": [
+      "అవును",
+      "సరే",
+      "yes",
+      "ok"
+    ],
+    "no": [
+      "వద్దు",
+      "లేదు",
+      "no",
+      "cancel"
+    ],
+    "stop": [
+      "ఆపు",
+      "stop"
+    ],
+    "repeat": [
+      "మళ్ళీ",
+      "repeat"
+    ],
+    "slower": [
+      "నెమ్మదిగా",
+      "slower"
+    ],
+    "faster": [
+      "వేగంగా",
+      "faster"
+    ]
+  },
+  "relationships": {
+    "కూతురు": "daughter",
+    "కొడుకు": "son"
+  },
+  "timeOffsets": {
+    "ఈరోజు": 0,
+    "నిన్న": -1,
+    "రేపు": 1,
+    "గత వారం": -7
+  },
+  "numberRules": {
+    "grouping": "Indian: thousand, lakh (100000), crore (10000000)",
+    "identifiers": "Read reference numbers, phone digits and account suffixes digit by digit. Never speak an OTP.",
+    "amounts": "Read the amount with its currency; do not change numerals or infer an absent unit."
+  },
+  "documentWords": {
+    "due_date": [
+      "due date",
+      "deadline"
+    ],
+    "amount": [
+      "amount",
+      "how much"
+    ],
+    "bill": [
+      "bill"
+    ],
+    "pension": [
+      "pension"
+    ],
+    "kyc": [
+      "KYC"
+    ]
+  },
+  "tone": "Use short colloquial spoken sentences. Hindi: understandable with Bhojpuri influence. Tamil: accessible colloquial Tamil; Madurai dialect is a target, not validated coverage. Keep common English words bill, OTP, KYC, PDF, EMI and insurance. No stereotype or invented dialect.",
+  "intentExamples": {
+    "explain": "Hello. I will read and explain your paperwork.",
+    "amount": "Explain only the amount printed in the document in తెలుగు.",
+    "due_date": "State the printed deadline, then the next step; ask if the date is ambiguous.",
+    "scam_check": "Name suspicious signals and advise independent verification. Never declare an unknown sender genuine.",
+    "share_summary": "Prepare this explanation to share? Say yes or no. This does not send a message."
+  },
+  "wisprSetup": "Use Wispr Flow to dictate into the question box. On iPhone, enable the Flow keyboard. On Android, use the Flow bubble with your keyboard. Select Tamil or Hinglish explicitly in Flow settings. On Android, select Hindi too.",
+  "ui": {
+    "camera": "పత్రాన్ని చదవండి",
+    "upload": "PDF లేదా చిత్రం చేర్చండి",
+    "paste": "SMS అతికించండి",
+    "samples": "నమూనా పత్రాలు",
+    "ask": "AccessSaathiని అడగండి",
+    "placeholder": "మీ పత్రం గురించి అడగండి",
+    "ready": "సిద్ధం",
+    "reading": "చదువుతున్నాం…",
+    "noDocument": "Add a document or choose a sample first.",
+    "unknown": "Not specified",
+    "scam": "Check this message",
+    "setup": "Use Wispr Flow to dictate into the question box. On iPhone, enable the Flow keyboard. On Android, use the Flow bubble with your keyboard. Select Tamil or Hinglish explicitly in Flow settings. On Android, select Hindi too.",
+    "voiceTest": "Hello. I will read and explain your paperwork.",
+    "cameraHold": "Hold the document flat inside the frame.",
+    "cameraUp": "Move the document a little higher.",
+    "cameraSteady": "Good. Hold still.",
+    "cameraBlur": "Hold still and improve the light.",
+    "captured": "Document captured.",
+    "noVoice": "ఈ భాష స్వరం అందుబాటులో లేదు. పరికర సెట్టింగ్‌లలో స్వరాన్ని చేర్చండి.",
+    "confirm": "Prepare this explanation to share? Say yes or no. This does not send a message.",
+    "cancelled": "Cancelled. Nothing was sent.",
+    "prepared": "Summary prepared. Open sharing options to choose an app and recipient.",
+    "stopped": "Speech stopped.",
+    "repeat": "మళ్లీ చదవండి",
+    "new": "మరో పత్రం చదవండి",
+    "due": "చివరి తేదీ",
+    "amount": "మొత్తం",
+    "explain": "మీ పత్రం వివరణ",
+    "scam_check": "Possible scam signals",
+    "share_summary": "Share a summary",
+    "headline": "మీ పత్రాలను చదివి సులభంగా వివరిస్తాం.",
+    "tagline": "మీ భాషలో. మీ వేగంతో.",
+    "settings": "సెట్టింగ్‌లు",
+    "languageLabel": "భాష",
+    "autoLabel": "ఆటో — భాషను గుర్తించు",
+    "questionHelp": "Wispr Flowతో మాట్లాడండి లేదా టైప్ చేయండి. 1.5 సెకన్ల విరామం తర్వాత పంపబడుతుంది లేదా Enter నొక్కండి.",
+    "stop": "ఆపు",
+    "readyShort": "సిద్ధం",
+    "sending": "విరామం తర్వాత పంపబడుతుంది…",
+    "footer": "మాట్లాడండి. స్పష్టంగా తెలుసుకోండి.",
+    "trySample": "నమూనాను ప్రయత్నించండి",
+    "sampleNote": "కల్పిత పత్రాలు. వ్యక్తిగత సమాచారం లేదు.",
+    "closeSamples": "నమూనాలను మూసివేయండి",
+    "pasteLabel": "సందేశం లేదా పత్రంలోని వచనాన్ని అతికించండి",
+    "smsPlaceholder": "వచనాన్ని ఇక్కడ అతికించండి. OTP లేదా పాస్‌వర్డ్ చేర్చవద్దు.",
+    "readText": "ఈ వచనాన్ని చదవండి",
+    "cancel": "రద్దు చేయి",
+    "settingsTitle": "మీకు సౌకర్యంగా మార్చుకోండి",
+    "appearance": "తెర రూపం",
+    "light": "తెలుపు",
+    "dark": "చీకటి",
+    "themeHelp": "చదవడానికి సులభమైన నేపథ్యాన్ని ఎంచుకోండి.",
+    "largeText": "పెద్ద అక్షరాలు",
+    "speed": "చదివే వేగం",
+    "testVoice": "ఈ భాష స్వరాన్ని పరీక్షించండి",
+    "flowSetup": "Wispr Flow సెటప్",
+    "done": "పూర్తయింది",
+    "welcome": "AccessSaathiకి స్వాగతం",
+    "chooseScreen": "సౌకర్యమైన తెరను ఎంచుకోండి",
+    "startIn": "ప్రారంభ భాష",
+    "voiceNote": "మీ పరికరంలో ఉన్న స్వరాలను వాడతాం. ఎంచుకున్న భాషను తనిఖీ చేస్తాం.",
+    "privacy": "వివరణ అడిగినప్పుడు మీ పత్రం OpenAIకి పంపబడుతుంది. ఈ యాప్ పత్రాలను డేటాబేస్‌లో నిల్వ చేయదు. ముందుగా కల్పిత నమూనాలను ప్రయత్నించండి.",
+    "start": "స్వరాన్ని పరీక్షించి ప్రారంభించండి",
+    "readSetup": "సెటప్‌ను చదివి వినిపించు",
+    "cameraTitle": "పత్రాన్ని సరిగ్గా ఉంచండి",
+    "cameraNote": "ఆటో క్యాప్చర్ స్పష్టత, స్థిరత్వాన్ని తనిఖీ చేస్తుంది. అన్ని అంచులు కనిపిస్తున్నాయని నిర్ధారించలేదు.",
+    "captureNow": "ఇప్పుడే ఫోటో తీయండి",
+    "cancelCamera": "కెమెరాను మూసివేయండి",
+    "yesPrepare": "అవును, సారాంశం సిద్ధం చేయండి",
+    "shareOptions": "షేరింగ్ ఎంపికలను తెరవండి",
+    "judge": "న్యాయనిర్ణేతల ప్యానెల్",
+    "skip": "ప్రశ్నకు వెళ్లండి",
+    "deviceVoice": "పరికర స్వరం",
+    "offlineAnswer": "నమూనా సమాధానం. కల్పిత పత్రం.",
+    "liveAnswer": "సమాధానం సిద్ధం. ముఖ్య వివరాలను అసలు పత్రంతో తనిఖీ చేయండి.",
+    "fictionalSample": "కల్పిత నమూనా",
+    "document": "పత్రం",
+    "noAction": "నిర్ధారణ కోసం ఏ చర్యా లేదు.",
+    "readFailed": "పత్రాన్ని చదవలేకపోయాం. స్పష్టమైన చిత్రం లేదా నమూనాను ప్రయత్నించండి.",
+    "flowRequirement": "ముందుగా Wispr Flowను ఇన్‌స్టాల్ చేసి సెటప్ చేయండి. మీరు చెప్పిన వచనాన్ని అది ఇక్కడ చేర్చుతుంది. ఈ వెబ్‌సైట్ మైక్రోఫోన్‌ను రికార్డ్ చేయదు.",
+    "electricityTitle": "విద్యుత్ బిల్లు",
+    "pensionTitle": "పెన్షన్ లేఖ",
+    "scamTitle": "అనుమానాస్పద బ్యాంక్ SMS",
+    "flowHint": "మీ పరికరంలో Wispr Flow అవసరం. Flow సెట్టింగ్‌లలో మీ భాషను ఎంచుకోండి.",
+    "flowSetupInstructions": "ముందుగా Wispr Flowను ఇన్‌స్టాల్ చేసి సెటప్ చేయండి. మీరు చెప్పిన వచనాన్ని అది ఇక్కడ చేర్చుతుంది. ఈ వెబ్‌సైట్ మైక్రోఫోన్‌ను రికార్డ్ చేయదు.",
+    "due_date": "చివరి తేదీ",
+    "clarify": "ప్రశ్నను స్పష్టంగా చెప్పండి",
+    "voiceHelp": "మాట్లాడి ప్రశ్న అడగడం ఎలా",
+    "flowStep1": "మీ పరికరంలో Wispr Flow ఇన్‌స్టాల్ చేసి సైన్ ఇన్ చేయండి.",
+    "flowStep2": "AccessSaathi ప్రశ్న పెట్టెను నొక్కండి.",
+    "flowStep3": "Flow ప్రారంభించండి: కంప్యూటర్‌లో దాని షార్ట్‌కట్, iPhoneలో Flow కీబోర్డ్ లేదా Androidలో Flow బబుల్ వాడండి.",
+    "flowStep4": "మీ ప్రశ్న చెప్పండి. Flow దానిని ఈ పెట్టెలో రాస్తుంది. Flow సెట్టింగ్‌లలో మీ భాష ఎంచుకోండి.",
+    "flowStep5": "1.5 సెకన్ల విరామం తర్వాత AccessSaathi వచన ప్రశ్నను పంపి పరికర స్వరంతో సమాధానం చదువుతుంది.",
+    "flowNoAPI": "Flow వేరే యాప్. ఈ వెబ్‌సైట్ వచనాన్ని మాత్రమే తీసుకుంటుంది, మైక్రోఫోన్ ఆడియోను కాదు. టైప్ కూడా చేయవచ్చు.",
+    "voiceStart": "Wispr Flowతో మాట్లాడండి",
+    "voiceStartHint": "ప్రశ్న పెట్టెను సిద్ధం చేస్తుంది. Flow షార్ట్‌కట్, కీబోర్డ్ లేదా బబుల్ వాడండి.",
+    "flowReady": "ప్రశ్న పెట్టె సిద్ధం. Wispr Flow ప్రారంభించి ప్రశ్న చెప్పండి. మీ ప్రశ్నను, సమాధానాన్ని చదివి వినిపిస్తాను.",
+    "heardTemplate": "మీరు అడిగింది: {question}.",
+    "receivedQuestion": "మీ ప్రశ్న అందింది.",
+    "documentReady": "పత్రం సిద్ధం. ఏమి తెలుసుకోవాలో లేదా చేయాలో Wispr Flowతో అడగండి.",
+    "next_steps": "తర్వాత చేయాల్సింది",
+    "amount_due_date": "మొత్తం మరియు చివరి తేదీ",
+    "document_type": "పత్రం రకం",
+    "speedChanged": "చదివే వేగం ఇప్పుడు {rate}.",
+    "copyDone": "సారాంశం కాపీ అయింది. అతికించేటప్పుడు గ్రహీతను ఎంచుకోండి. ఏదీ పంపలేదు.",
+    "shareClosed": "షేరింగ్ ఎంపికలు మూసివేశారు. సందేశం చేరిందో లేదో నిర్ధారించలేను.",
+    "shareFailed": "షేర్ చేయలేకపోయాం. సమాధానం కాపీ చేసి గ్రహీతను మీరే ఎంచుకోవచ్చు.",
+    "familyContact": "ఈ డెమో కుటుంబ పరిచయం",
+    "raviSon": "రవి · కుమారుడు",
+    "phoneLabel": "రవి ఫోన్ నంబర్",
+    "saveContact": "ఈ పరికరంలో సేవ్ చేయి",
+    "contactPrivacy": "ఈ బ్రౌజర్‌లోనే నిల్వ. OpenAIకి పంపబడదు. నంబర్ ముందుగా లేదు.",
+    "callChoice": "రవికి కాల్ చేయి",
+    "smsChoice": "బిల్లుతో రవికి SMS",
+    "contactNeeded": "కాల్ లేదా SMS తెరవడానికి సెట్టింగ్‌లలో రవి నంబర్ చేర్చండి.",
+    "contactSaved": "రవి నంబర్ సేవ్ అయింది. కాల్ లేదా SMS అని చెప్పండి.",
+    "invalidPhone": "సరైన నంబర్ ఇవ్వండి. భారత్ బయట అయితే దేశ కోడ్ చేర్చండి.",
+    "callOpening": "రవి డయలర్ తెరుస్తున్నాను. ఫోన్‌లో కాల్ నిర్ధారించండి. కనెక్ట్ అయిందని నిర్ధారించలేను.",
+    "smsOpening": "బిల్లు వివరాలు, నమూనా PDF లింక్‌తో SMS తెరుస్తున్నాను. ఫోన్‌లో చూసి Send నొక్కండి. AccessSaathi ఏదీ పంపలేదు.",
+    "phoneHandoff": "డయలర్ లేదా SMS కోసం కింద నొక్కాల్సి రావచ్చు.",
+    "shareBill": "PDF కాపీ షేర్ చేయి",
+    "copyMessage": "సిద్ధమైన SMS కాపీ చేయి",
+    "billCopy": "బిల్లు PDF కాపీ",
+    "billMessage": "{name}, ఈ బిల్లు చెల్లించడానికి సహాయం చేయండి: {amount}, చివరి తేదీ {date}.",
+    "offerAction": "రవి · కుమారుడు. రవికి కాల్ చేయి / బిల్లుతో రవికి SMS?",
+    "languageChanged": "ఇక తెలుగులో మాట్లాడతాను.",
+    "autoReply": "ప్రతి ప్రశ్న భాషలో సమాధానం ఇస్తాను."
+  },
+  "englishName": "Telugu",
+  "intentTriggers": {
+    "share_summary": [
+      "share",
+      "send",
+      "forward",
+      "daughter",
+      "son"
+    ],
+    "next_steps": [
+      "what should i do",
+      "what do i do",
+      "what to do",
+      "next step",
+      "need to do",
+      "how to pay",
+      "how do i pay",
+      "take action"
+    ],
+    "amount": [
+      "amount",
+      "how much",
+      "payable",
+      "total",
+      "cost"
+    ],
+    "due_date": [
+      "due date",
+      "deadline",
+      "when",
+      "date"
+    ],
+    "document_type": [
+      "what type",
+      "what kind",
+      "which document",
+      "is this a bill"
+    ],
+    "explain": [
+      "explain",
+      "summarize",
+      "summary",
+      "read the document",
+      "read this document",
+      "what does this say",
+      "what is this"
+    ]
+  },
+  "privateTerms": [
+    "otp",
+    "password",
+    "pin",
+    "cvv",
+    "पासवर्ड",
+    "கடவுச்சொல்"
+  ],
+  "billActions": {
+    "contactAliases": [
+      "ravi",
+      "रवि",
+      "रवी",
+      "ரவி",
+      "my son",
+      "बेटा",
+      "மகன்"
+    ],
+    "delegate": [
+      "i will ask",
+      "i’ll ask",
+      "i'll ask",
+      "ask",
+      "tell",
+      "my son",
+      "pay",
+      "बोल",
+      "कहू",
+      "कहूँ",
+      "बेटा",
+      "உதவி",
+      "மகன்",
+      "கேட்க"
+    ],
+    "call": [
+      "call",
+      "phone",
+      "dial",
+      "कॉल",
+      "फोन",
+      "அழை",
+      "போன்"
+    ],
+    "sms": [
+      "sms",
+      "message",
+      "remind",
+      "text",
+      "संदेश",
+      "मैसेज",
+      "याद",
+      "செய்தி",
+      "நினைவூட்டு"
+    ],
+    "negateCall": [
+      "do not call",
+      "don't call",
+      "dont call",
+      "कॉल मत",
+      "फोन मत",
+      "அழைக்காத"
+    ],
+    "negateSms": [
+      "do not send",
+      "don't send",
+      "dont send",
+      "SMS मत",
+      "sms मत",
+      "அனுப்பாத"
+    ],
+    "genericCall": [
+      "call",
+      "call him",
+      "phone him",
+      "dial him",
+      "कॉल करो",
+      "फोन करो",
+      "அழை",
+      "அவரை அழை"
+    ],
+    "genericSms": [
+      "send sms",
+      "send him",
+      "sms him",
+      "send a message",
+      "send message",
+      "remind him",
+      "SMS அனுப்பு",
+      "செய்தி அனுப்பு",
+      "SMS भेजो"
+    ]
+  },
+  "languageCommands": [
+    "speak in telugu",
+    "speak telugu",
+    "reply in telugu",
+    "answer in telugu",
+    "respond in telugu",
+    "read in telugu",
+    "switch to telugu",
+    "tell me in telugu",
+    "telugu please",
+    "speak in Telugu",
+    "speak Telugu",
+    "reply in Telugu",
+    "answer in Telugu",
+    "respond in Telugu",
+    "read in Telugu",
+    "switch to Telugu",
+    "tell me in Telugu",
+    "Telugu please",
+    "తెలుగులో చెప్పు",
+    "తెలుగులో మాట్లాడండి"
+  ],
+  "autoLanguageCommands": [
+    "auto detect language",
+    "auto language",
+    "switch to auto",
+    "detect language automatically",
+    "हर सवाल की भाषा में बोलो",
+    "தானாக மொழியைத் தேர்ந்தெடு"
+  ]
+}

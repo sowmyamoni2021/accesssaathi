@@ -1,0 +1,377 @@
+{
+  "code": "bn",
+  "name": "বাংলা",
+  "speechLocale": "bn-IN",
+  "status": "beta",
+  "validation": "Authored starter phrases; native-speaker and dialect evaluation pending.",
+  "commands": {
+    "yes": [
+      "হ্যাঁ",
+      "ঠিক আছে",
+      "yes",
+      "ok"
+    ],
+    "no": [
+      "না",
+      "no",
+      "cancel"
+    ],
+    "stop": [
+      "থামুন",
+      "stop"
+    ],
+    "repeat": [
+      "আবার",
+      "repeat"
+    ],
+    "slower": [
+      "আস্তে",
+      "slower"
+    ],
+    "faster": [
+      "তাড়াতাড়ি",
+      "faster"
+    ]
+  },
+  "relationships": {
+    "মেয়ে": "daughter",
+    "ছেলে": "son"
+  },
+  "timeOffsets": {
+    "আজ": 0,
+    "গতকাল": -1,
+    "আগামীকাল": 1,
+    "গত সপ্তাহ": -7
+  },
+  "numberRules": {
+    "grouping": "Indian: thousand, lakh (100000), crore (10000000)",
+    "identifiers": "Read reference numbers, phone digits and account suffixes digit by digit. Never speak an OTP.",
+    "amounts": "Read the amount with its currency; do not change numerals or infer an absent unit."
+  },
+  "documentWords": {
+    "due_date": [
+      "due date",
+      "deadline"
+    ],
+    "amount": [
+      "amount",
+      "how much"
+    ],
+    "bill": [
+      "bill"
+    ],
+    "pension": [
+      "pension"
+    ],
+    "kyc": [
+      "KYC"
+    ]
+  },
+  "tone": "Use short colloquial spoken sentences. Hindi: understandable with Bhojpuri influence. Tamil: accessible colloquial Tamil; Madurai dialect is a target, not validated coverage. Keep common English words bill, OTP, KYC, PDF, EMI and insurance. No stereotype or invented dialect.",
+  "intentExamples": {
+    "explain": "Hello. I will read and explain your paperwork.",
+    "amount": "Explain only the amount printed in the document in বাংলা.",
+    "due_date": "State the printed deadline, then the next step; ask if the date is ambiguous.",
+    "scam_check": "Name suspicious signals and advise independent verification. Never declare an unknown sender genuine.",
+    "share_summary": "Prepare this explanation to share? Say yes or no. This does not send a message."
+  },
+  "wisprSetup": "Use Wispr Flow to dictate into the question box. On iPhone, enable the Flow keyboard. On Android, use the Flow bubble with your keyboard. Select Tamil or Hinglish explicitly in Flow settings. On Android, select Hindi too.",
+  "ui": {
+    "camera": "নথি পড়ুন",
+    "upload": "PDF বা ছবি যোগ করুন",
+    "paste": "SMS পেস্ট করুন",
+    "samples": "নমুনা নথি দেখুন",
+    "ask": "AccessSaathi-কে জিজ্ঞাসা করুন",
+    "placeholder": "আপনার নথি সম্পর্কে জিজ্ঞাসা করুন",
+    "ready": "প্রস্তুত",
+    "reading": "পড়ছি…",
+    "noDocument": "Add a document or choose a sample first.",
+    "unknown": "Not specified",
+    "scam": "Check this message",
+    "setup": "Use Wispr Flow to dictate into the question box. On iPhone, enable the Flow keyboard. On Android, use the Flow bubble with your keyboard. Select Tamil or Hinglish explicitly in Flow settings. On Android, select Hindi too.",
+    "voiceTest": "Hello. I will read and explain your paperwork.",
+    "cameraHold": "Hold the document flat inside the frame.",
+    "cameraUp": "Move the document a little higher.",
+    "cameraSteady": "Good. Hold still.",
+    "cameraBlur": "Hold still and improve the light.",
+    "captured": "Document captured.",
+    "noVoice": "এই ভাষার কণ্ঠ নেই। ডিভাইসের সেটিংসে কণ্ঠ যোগ করুন।",
+    "confirm": "Prepare this explanation to share? Say yes or no. This does not send a message.",
+    "cancelled": "Cancelled. Nothing was sent.",
+    "prepared": "Summary prepared. Open sharing options to choose an app and recipient.",
+    "stopped": "Speech stopped.",
+    "repeat": "আবার পড়ুন",
+    "new": "অন্য নথি পড়ুন",
+    "due": "শেষ তারিখ",
+    "amount": "পরিমাণ",
+    "explain": "আপনার নথির ব্যাখ্যা",
+    "scam_check": "Possible scam signals",
+    "share_summary": "Share a summary",
+    "headline": "আপনার নথি পড়ে সহজ ভাষায় বুঝিয়ে দিই।",
+    "tagline": "আপনার ভাষায়। আপনার সুবিধামতো।",
+    "settings": "সেটিংস",
+    "languageLabel": "ভাষা",
+    "autoLabel": "স্বয়ংক্রিয় — ভাষা শনাক্ত করুন",
+    "questionHelp": "Wispr Flow দিয়ে বলুন বা টাইপ করুন। ১.৫ সেকেন্ড বিরতির পরে পাঠানো হবে, অথবা Enter চাপুন।",
+    "stop": "থামুন",
+    "readyShort": "প্রস্তুত",
+    "sending": "বিরতির পরে পাঠানো হবে…",
+    "footer": "বলুন। সহজে বুঝুন।",
+    "trySample": "নমুনা দেখুন",
+    "sampleNote": "কাল্পনিক নথি। ব্যক্তিগত তথ্য নেই।",
+    "closeSamples": "নমুনা বন্ধ করুন",
+    "pasteLabel": "বার্তা বা নথির লেখা পেস্ট করুন",
+    "smsPlaceholder": "এখানে লেখা পেস্ট করুন। OTP বা পাসওয়ার্ড দেবেন না।",
+    "readText": "এই লেখা পড়ুন",
+    "cancel": "বাতিল করুন",
+    "settingsTitle": "আপনার সুবিধামতো বেছে নিন",
+    "appearance": "স্ক্রিনের রূপ",
+    "light": "হালকা",
+    "dark": "গাঢ়",
+    "themeHelp": "যে পটভূমিতে পড়তে সুবিধা হয় সেটি বেছে নিন।",
+    "largeText": "বড় অক্ষর",
+    "speed": "পড়ার গতি",
+    "testVoice": "এই ভাষার কণ্ঠ পরীক্ষা করুন",
+    "flowSetup": "Wispr Flow সেটআপ",
+    "done": "হয়ে গেছে",
+    "welcome": "AccessSaathi-তে স্বাগতম",
+    "chooseScreen": "সুবিধাজনক স্ক্রিন বেছে নিন",
+    "startIn": "শুরুর ভাষা",
+    "voiceNote": "আপনার ডিভাইসের উপলব্ধ কণ্ঠ ব্যবহার করা হয়। নির্বাচিত ভাষা পরীক্ষা করব।",
+    "privacy": "ব্যাখ্যা চাইলে আপনার নথি OpenAI-তে পাঠানো হয়। এই অ্যাপ ডেটাবেসে নথি রাখে না। আগে কাল্পনিক নমুনা দেখুন।",
+    "start": "কণ্ঠ পরীক্ষা করে শুরু করুন",
+    "readSetup": "সেটআপ পড়ে শোনান",
+    "cameraTitle": "নথিটি ঠিকভাবে ধরুন",
+    "cameraNote": "স্বয়ংক্রিয় ছবি তোলার সময় স্পষ্টতা ও স্থিরতা দেখা হয়। সব প্রান্ত দেখা যাচ্ছে কি না নিশ্চিত করা যায় না।",
+    "captureNow": "এখন ছবি তুলুন",
+    "cancelCamera": "ক্যামেরা বন্ধ করুন",
+    "yesPrepare": "হ্যাঁ, সারাংশ তৈরি করুন",
+    "shareOptions": "শেয়ার করার বিকল্প খুলুন",
+    "judge": "বিচারকদের প্যানেল",
+    "skip": "প্রশ্নে যান",
+    "deviceVoice": "ডিভাইসের কণ্ঠ",
+    "offlineAnswer": "নমুনার উত্তর। কাল্পনিক নথি।",
+    "liveAnswer": "উত্তর প্রস্তুত। গুরুত্বপূর্ণ তথ্য মূল নথির সঙ্গে মিলিয়ে নিন।",
+    "fictionalSample": "কাল্পনিক নমুনা",
+    "document": "নথি",
+    "noAction": "নিশ্চিত করার মতো কোনো কাজ নেই।",
+    "readFailed": "নথি পড়া যায়নি। স্পষ্ট ছবি বা নমুনা ব্যবহার করুন।",
+    "flowRequirement": "আগে Wispr Flow ইনস্টল ও সেটআপ করুন। এটি আপনার বলা কথা এখানে লেখে। এই ওয়েবসাইট মাইক্রোফোন রেকর্ড করে না।",
+    "electricityTitle": "বিদ্যুৎ বিল",
+    "pensionTitle": "পেনশনের চিঠি",
+    "scamTitle": "সন্দেহজনক ব্যাংক SMS",
+    "flowHint": "ডিভাইসে Wispr Flow দরকার। Flow সেটিংসে আপনার ভাষা বেছে নিন।",
+    "flowSetupInstructions": "আগে Wispr Flow ইনস্টল ও সেটআপ করুন। এটি আপনার বলা কথা এখানে লেখে। এই ওয়েবসাইট মাইক্রোফোন রেকর্ড করে না।",
+    "due_date": "শেষ তারিখ",
+    "clarify": "প্রশ্নটি একটু স্পষ্ট করুন",
+    "voiceHelp": "কথা বলে প্রশ্ন করবেন কীভাবে",
+    "flowStep1": "ডিভাইসে Wispr Flow ইনস্টল করে সাইন ইন করুন।",
+    "flowStep2": "AccessSaathi প্রশ্নের বাক্সে ক্লিক করুন।",
+    "flowStep3": "Flow চালু করুন: কম্পিউটারে তার শর্টকাট, iPhone-এ Flow কিবোর্ড, Android-এ Flow বাবল ব্যবহার করুন।",
+    "flowStep4": "প্রশ্নটি বলুন। Flow সেটি এই বাক্সে লেখে। Flow সেটিংসে আপনার ভাষা বেছে নিন।",
+    "flowStep5": "১.৫ সেকেন্ড বিরতির পরে AccessSaathi লেখা প্রশ্নটি পাঠায় এবং ডিভাইসের কণ্ঠে উত্তর পড়ে।",
+    "flowNoAPI": "Flow আলাদা অ্যাপ। এই ওয়েবসাইট লেখা পায়, মাইক্রোফোনের অডিও নয়। টাইপও করতে পারেন।",
+    "voiceStart": "Wispr Flow দিয়ে বলুন",
+    "voiceStartHint": "প্রশ্নের বাক্স প্রস্তুত করে। Flow শর্টকাট, কিবোর্ড বা বাবল দিয়ে বলা শুরু করুন।",
+    "flowReady": "প্রশ্নের বাক্স প্রস্তুত। Wispr Flow চালু করে প্রশ্ন বলুন। আপনার প্রশ্ন এবং উত্তর পড়ে শোনাব।",
+    "heardTemplate": "আপনি জিজ্ঞাসা করেছেন: {question}।",
+    "receivedQuestion": "আপনার প্রশ্ন পেয়েছি।",
+    "documentReady": "নথি প্রস্তুত। কী জানতে বা করতে চান Wispr Flow দিয়ে জিজ্ঞাসা করুন।",
+    "next_steps": "পরের পদক্ষেপ",
+    "amount_due_date": "পরিমাণ ও শেষ তারিখ",
+    "document_type": "নথির ধরন",
+    "speedChanged": "পড়ার গতি এখন {rate}।",
+    "copyDone": "সারাংশ কপি হয়েছে। পেস্ট করার সময় প্রাপক বেছে নিন। কিছু পাঠানো হয়নি।",
+    "shareClosed": "শেয়ার করার বিকল্প বন্ধ হয়েছে। বার্তা পৌঁছেছে কি না নিশ্চিত করতে পারি না।",
+    "shareFailed": "শেয়ার করা যায়নি। উত্তর কপি করে প্রাপক নিজে বেছে নিতে পারেন।",
+    "familyContact": "এই ডেমোর পরিবারের যোগাযোগ",
+    "raviSon": "রবি · ছেলে",
+    "phoneLabel": "রবির ফোন নম্বর",
+    "saveContact": "এই ডিভাইসে সেভ করুন",
+    "contactPrivacy": "শুধু এই ব্রাউজারে থাকবে। OpenAI-তে যাবে না। আগে থেকে নম্বর দেওয়া নেই।",
+    "callChoice": "রবিকে কল করুন",
+    "smsChoice": "বিলসহ রবিকে SMS",
+    "contactNeeded": "কল বা SMS খোলার আগে সেটিংসে রবির নম্বর যোগ করুন।",
+    "contactSaved": "রবির নম্বর সেভ হয়েছে। কল বা SMS বলতে পারেন।",
+    "invalidPhone": "সঠিক নম্বর দিন। ভারতের বাইরে হলে দেশের কোড দিন।",
+    "callOpening": "রবির ডায়ালার খুলছি। ফোনে কল নিশ্চিত করুন। সংযোগ হয়েছে কি না নিশ্চিত করতে পারি না।",
+    "smsOpening": "বিলের তথ্য ও নমুনা PDF লিংকসহ SMS খুলছি। ফোনে দেখে Send চাপুন। AccessSaathi কিছু পাঠায়নি।",
+    "phoneHandoff": "ডায়ালার বা SMS খুলতে নিচে ট্যাপ লাগতে পারে।",
+    "shareBill": "PDF কপি শেয়ার করুন",
+    "copyMessage": "তৈরি SMS কপি করুন",
+    "billCopy": "বিলের PDF কপি",
+    "billMessage": "{name}, এই বিল দিতে সাহায্য করুন: {amount}, শেষ তারিখ {date}।",
+    "offerAction": "রবি · ছেলে. রবিকে কল করুন / বিলসহ রবিকে SMS?",
+    "languageChanged": "এবার বাংলায় বলব।",
+    "autoReply": "প্রতিটি প্রশ্নের ভাষায় উত্তর দেব।"
+  },
+  "englishName": "Bengali",
+  "intentTriggers": {
+    "share_summary": [
+      "share",
+      "send",
+      "forward",
+      "daughter",
+      "son"
+    ],
+    "next_steps": [
+      "what should i do",
+      "what do i do",
+      "what to do",
+      "next step",
+      "need to do",
+      "how to pay",
+      "how do i pay",
+      "take action"
+    ],
+    "amount": [
+      "amount",
+      "how much",
+      "payable",
+      "total",
+      "cost"
+    ],
+    "due_date": [
+      "due date",
+      "deadline",
+      "when",
+      "date"
+    ],
+    "document_type": [
+      "what type",
+      "what kind",
+      "which document",
+      "is this a bill"
+    ],
+    "explain": [
+      "explain",
+      "summarize",
+      "summary",
+      "read the document",
+      "read this document",
+      "what does this say",
+      "what is this"
+    ]
+  },
+  "privateTerms": [
+    "otp",
+    "password",
+    "pin",
+    "cvv",
+    "पासवर्ड",
+    "கடவுச்சொல்"
+  ],
+  "billActions": {
+    "contactAliases": [
+      "ravi",
+      "रवि",
+      "रवी",
+      "ரவி",
+      "my son",
+      "बेटा",
+      "மகன்"
+    ],
+    "delegate": [
+      "i will ask",
+      "i’ll ask",
+      "i'll ask",
+      "ask",
+      "tell",
+      "my son",
+      "pay",
+      "बोल",
+      "कहू",
+      "कहूँ",
+      "बेटा",
+      "உதவி",
+      "மகன்",
+      "கேட்க"
+    ],
+    "call": [
+      "call",
+      "phone",
+      "dial",
+      "कॉल",
+      "फोन",
+      "அழை",
+      "போன்"
+    ],
+    "sms": [
+      "sms",
+      "message",
+      "remind",
+      "text",
+      "संदेश",
+      "मैसेज",
+      "याद",
+      "செய்தி",
+      "நினைவூட்டு"
+    ],
+    "negateCall": [
+      "do not call",
+      "don't call",
+      "dont call",
+      "कॉल मत",
+      "फोन मत",
+      "அழைக்காத"
+    ],
+    "negateSms": [
+      "do not send",
+      "don't send",
+      "dont send",
+      "SMS मत",
+      "sms मत",
+      "அனுப்பாத"
+    ],
+    "genericCall": [
+      "call",
+      "call him",
+      "phone him",
+      "dial him",
+      "कॉल करो",
+      "फोन करो",
+      "அழை",
+      "அவரை அழை"
+    ],
+    "genericSms": [
+      "send sms",
+      "send him",
+      "sms him",
+      "send a message",
+      "send message",
+      "remind him",
+      "SMS அனுப்பு",
+      "செய்தி அனுப்பு",
+      "SMS भेजो"
+    ]
+  },
+  "languageCommands": [
+    "speak in bengali",
+    "speak bengali",
+    "reply in bengali",
+    "answer in bengali",
+    "respond in bengali",
+    "read in bengali",
+    "switch to bengali",
+    "tell me in bengali",
+    "bengali please",
+    "speak in Bengali",
+    "speak Bengali",
+    "reply in Bengali",
+    "answer in Bengali",
+    "respond in Bengali",
+    "read in Bengali",
+    "switch to Bengali",
+    "tell me in Bengali",
+    "Bengali please",
+    "বাংলায় বলুন"
+  ],
+  "autoLanguageCommands": [
+    "auto detect language",
+    "auto language",
+    "switch to auto",
+    "detect language automatically",
+    "हर सवाल की भाषा में बोलो",
+    "தானாக மொழியைத் தேர்ந்தெடு"
+  ]
+}

@@ -1,0 +1,374 @@
+{
+  "code": "en",
+  "name": "English",
+  "speechLocale": "en-IN",
+  "status": "beta",
+  "validation": "Authored starter phrases; native-speaker and dialect evaluation pending.",
+  "commands": {
+    "yes": [
+      "yes",
+      "okay",
+      "go ahead",
+      "ok"
+    ],
+    "no": [
+      "no",
+      "cancel"
+    ],
+    "stop": [
+      "stop",
+      "enough"
+    ],
+    "repeat": [
+      "repeat",
+      "again"
+    ],
+    "slower": [
+      "slower"
+    ],
+    "faster": [
+      "faster"
+    ]
+  },
+  "relationships": {
+    "daughter": "daughter",
+    "son": "son",
+    "older brother": "older_brother"
+  },
+  "timeOffsets": {
+    "yesterday": -1,
+    "today": 0,
+    "tomorrow": 1,
+    "last week": -7
+  },
+  "numberRules": {
+    "grouping": "Indian: thousand, lakh (100000), crore (10000000)",
+    "identifiers": "Read reference numbers, phone digits and account suffixes digit by digit. Never speak an OTP.",
+    "amounts": "Read the amount with its currency; do not change numerals or infer an absent unit."
+  },
+  "documentWords": {
+    "due_date": [
+      "due date",
+      "deadline"
+    ],
+    "amount": [
+      "amount",
+      "how much"
+    ],
+    "bill": [
+      "bill"
+    ],
+    "pension": [
+      "pension"
+    ],
+    "kyc": [
+      "KYC"
+    ]
+  },
+  "tone": "Use short colloquial spoken sentences. Hindi: understandable with Bhojpuri influence. Tamil: accessible colloquial Tamil; Madurai dialect is a target, not validated coverage. Keep common English words bill, OTP, KYC, PDF, EMI and insurance. No stereotype or invented dialect.",
+  "intentExamples": {
+    "explain": "Hello. I will read and explain your paperwork.",
+    "amount": "The sample bill is 840 rupees.",
+    "due_date": "State the printed deadline, then the next step; ask if the date is ambiguous.",
+    "scam_check": "Name suspicious signals and advise independent verification. Never declare an unknown sender genuine.",
+    "share_summary": "Prepare this explanation to share? Say yes or no. This does not send a message."
+  },
+  "wisprSetup": "Use Wispr Flow to dictate into the question box. On iPhone, enable the Flow keyboard. On Android, use the Flow bubble with your keyboard. Select Tamil or Hinglish explicitly in Flow settings. On Android, select Hindi too.",
+  "ui": {
+    "camera": "Read a document",
+    "upload": "Upload PDF or image",
+    "paste": "Paste an SMS",
+    "samples": "Try sample documents",
+    "ask": "Ask AccessSaathi",
+    "placeholder": "Ask about your document",
+    "ready": "Ready",
+    "reading": "Reading your document…",
+    "noDocument": "Add a document or choose a sample first.",
+    "unknown": "Not specified",
+    "scam": "Check this message",
+    "setup": "Use Wispr Flow to dictate into the question box. On iPhone, enable the Flow keyboard. On Android, use the Flow bubble with your keyboard. Select Tamil or Hinglish explicitly in Flow settings. On Android, select Hindi too.",
+    "voiceTest": "Hello. I will read and explain your paperwork.",
+    "cameraHold": "Hold the document flat inside the frame.",
+    "cameraUp": "Move the document a little higher.",
+    "cameraSteady": "Good. Hold still.",
+    "cameraBlur": "Hold still and improve the light.",
+    "captured": "Document captured.",
+    "noVoice": "No matching speech voice is available. Install a voice for this language in your device settings, then reload.",
+    "confirm": "Prepare this explanation to share? Say yes or no. This does not send a message.",
+    "cancelled": "Cancelled. Nothing was sent.",
+    "prepared": "Summary prepared. Open sharing options to choose an app and recipient.",
+    "stopped": "Speech stopped.",
+    "repeat": "Read aloud again",
+    "new": "Read another document",
+    "due": "Due date",
+    "amount": "Amount",
+    "explain": "Your document, explained",
+    "scam_check": "Possible scam signals",
+    "share_summary": "Share a summary",
+    "headline": "Your paperwork, read out and explained.",
+    "tagline": "In your language. At your pace.",
+    "settings": "Settings",
+    "languageLabel": "Language",
+    "autoLabel": "Auto — detect language",
+    "questionHelp": "Dictate with Wispr Flow or type. Sends after a 1.5-second pause, or press Enter.",
+    "stop": "Stop",
+    "readyShort": "Ready",
+    "sending": "Sending after pause…",
+    "footer": "Voice in. Clarity out.",
+    "trySample": "Try a sample",
+    "sampleNote": "Fictional documents. No personal information.",
+    "closeSamples": "Close samples",
+    "pasteLabel": "Paste the message or document text",
+    "smsPlaceholder": "Paste text here. Never include an OTP or password.",
+    "readText": "Read this text",
+    "cancel": "Cancel",
+    "settingsTitle": "Make it comfortable",
+    "appearance": "Screen appearance",
+    "light": "Light",
+    "dark": "Dark",
+    "themeHelp": "Choose the background that is easiest to read.",
+    "largeText": "Large text",
+    "speed": "Reading speed",
+    "testVoice": "Test this language’s voice",
+    "flowSetup": "Wispr Flow setup",
+    "done": "Done",
+    "welcome": "Welcome to AccessSaathi",
+    "chooseScreen": "Choose a comfortable screen",
+    "startIn": "Start in",
+    "voiceNote": "Speech uses voices available on your device. We check the selected language.",
+    "privacy": "Your own document is sent to OpenAI when you ask for an explanation. This app does not save documents to a database. Try fictional samples first.",
+    "start": "Start with a voice check",
+    "readSetup": "Read setup aloud",
+    "cameraTitle": "Position your document",
+    "cameraNote": "Auto-capture checks sharpness and stability. It cannot confirm that all page edges are visible.",
+    "captureNow": "Capture now",
+    "cancelCamera": "Cancel camera",
+    "yesPrepare": "Yes, prepare summary",
+    "shareOptions": "Open sharing options",
+    "judge": "Judge panel",
+    "skip": "Skip to question",
+    "deviceVoice": "Device voice",
+    "offlineAnswer": "Sample answer. Fictional document.",
+    "liveAnswer": "Answer ready. Check important details against the original.",
+    "fictionalSample": "Fictional sample",
+    "document": "Document",
+    "noAction": "There is no action waiting for confirmation.",
+    "readFailed": "Could not read this document. Try a clearer image or use a sample.",
+    "flowRequirement": "Install and configure Wispr Flow first. It inserts dictated text here; this website does not record your microphone.",
+    "electricityTitle": "Electricity bill",
+    "pensionTitle": "Pension letter",
+    "scamTitle": "Suspicious bank SMS",
+    "flowHint": "Requires Wispr Flow on your device. Select your spoken language in Flow settings.",
+    "flowSetupInstructions": "Install and configure Wispr Flow first. It inserts dictated text here; this website does not record your microphone. Use Wispr Flow to dictate into the question box. On iPhone, enable the Flow keyboard. On Android, use the Flow bubble with your keyboard. Select Tamil or Hinglish explicitly in Flow settings. On Android, select Hindi too.",
+    "due_date": "Due date",
+    "clarify": "Please clarify your question",
+    "voiceHelp": "How voice input works",
+    "flowStep1": "Install Wispr Flow and sign in on your device.",
+    "flowStep2": "Click the Ask AccessSaathi question box.",
+    "flowStep3": "Start Flow: use its shortcut on a computer, Flow keyboard on iPhone, or Flow bubble on Android.",
+    "flowStep4": "Speak your question. Flow writes your words into this box. Select your spoken language in Flow settings.",
+    "flowStep5": "After a 1.5-second pause, AccessSaathi sends the text question and reads its answer using a device voice.",
+    "flowNoAPI": "Flow is a separate app. This website receives text, not microphone audio. You can also type.",
+    "voiceStart": "Speak with Wispr Flow",
+    "voiceStartHint": "Prepares the question box. Start dictation with Flow’s shortcut, keyboard or bubble.",
+    "flowReady": "Question box ready. Start Wispr Flow with its shortcut, keyboard or bubble, then say your question. I’ll read your request and answer aloud.",
+    "heardTemplate": "You asked: {question}.",
+    "receivedQuestion": "I received your question.",
+    "documentReady": "Document ready. Use Wispr Flow to ask what you want to know or do.",
+    "next_steps": "What to do next",
+    "amount_due_date": "Amount and deadline",
+    "document_type": "Document type",
+    "speedChanged": "Reading speed is now {rate}.",
+    "copyDone": "Summary copied. You choose the recipient when you paste it. Nothing has been sent.",
+    "shareClosed": "Sharing options closed. I cannot confirm whether a message was delivered.",
+    "shareFailed": "Could not share. You can copy the answer and choose a recipient yourself.",
+    "familyContact": "Family contact for this demo",
+    "raviSon": "Ravi · son",
+    "phoneLabel": "Ravi’s phone number",
+    "saveContact": "Save on this device",
+    "contactPrivacy": "Only stored in this browser. Never sent to OpenAI. No number is prefilled.",
+    "callChoice": "Call Ravi",
+    "smsChoice": "SMS Ravi with the bill",
+    "contactNeeded": "Add Ravi’s phone number in settings before I can open a call or SMS.",
+    "contactSaved": "Ravi’s number is saved on this device. You can say call Ravi or SMS Ravi.",
+    "invalidPhone": "Enter a valid phone number, with country code if outside India.",
+    "callOpening": "Opening Ravi’s dialer. Confirm the call on your phone. I cannot confirm that it connected.",
+    "smsOpening": "Opening an SMS to Ravi with the bill details and sample PDF link. Review and press Send on your phone. Nothing has been sent by AccessSaathi.",
+    "phoneHandoff": "Your phone may require a tap below to open the dialer or SMS app.",
+    "shareBill": "Share a PDF copy",
+    "copyMessage": "Copy prepared SMS",
+    "billCopy": "Bill PDF copy",
+    "billMessage": "{name}, please help pay this bill: {amount}, due {date}.",
+    "offerAction": "Ravi · son. Call Ravi / SMS Ravi with the bill?",
+    "languageChanged": "I’ll speak in English.",
+    "autoReply": "I’ll choose the reply language from each question."
+  },
+  "englishName": "English",
+  "intentTriggers": {
+    "share_summary": [
+      "share",
+      "send",
+      "forward",
+      "daughter",
+      "son"
+    ],
+    "next_steps": [
+      "what should i do",
+      "what do i do",
+      "what to do",
+      "next step",
+      "need to do",
+      "how to pay",
+      "how do i pay",
+      "take action"
+    ],
+    "amount": [
+      "amount",
+      "how much",
+      "payable",
+      "total",
+      "cost"
+    ],
+    "due_date": [
+      "due date",
+      "deadline",
+      "when",
+      "date"
+    ],
+    "document_type": [
+      "what type",
+      "what kind",
+      "which document",
+      "is this a bill"
+    ],
+    "explain": [
+      "explain",
+      "summarize",
+      "summary",
+      "read the document",
+      "read this document",
+      "what does this say",
+      "what is this"
+    ]
+  },
+  "privateTerms": [
+    "otp",
+    "password",
+    "pin",
+    "cvv",
+    "पासवर्ड",
+    "கடவுச்சொல்"
+  ],
+  "billActions": {
+    "contactAliases": [
+      "ravi",
+      "रवि",
+      "रवी",
+      "ரவி",
+      "my son",
+      "बेटा",
+      "மகன்"
+    ],
+    "delegate": [
+      "i will ask",
+      "i’ll ask",
+      "i'll ask",
+      "ask",
+      "tell",
+      "my son",
+      "pay",
+      "बोल",
+      "कहू",
+      "कहूँ",
+      "बेटा",
+      "உதவி",
+      "மகன்",
+      "கேட்க"
+    ],
+    "call": [
+      "call",
+      "phone",
+      "dial",
+      "कॉल",
+      "फोन",
+      "அழை",
+      "போன்"
+    ],
+    "sms": [
+      "sms",
+      "message",
+      "remind",
+      "text",
+      "संदेश",
+      "मैसेज",
+      "याद",
+      "செய்தி",
+      "நினைவூட்டு"
+    ],
+    "negateCall": [
+      "do not call",
+      "don't call",
+      "dont call",
+      "कॉल मत",
+      "फोन मत",
+      "அழைக்காத"
+    ],
+    "negateSms": [
+      "do not send",
+      "don't send",
+      "dont send",
+      "SMS मत",
+      "sms मत",
+      "அனுப்பாத"
+    ],
+    "genericCall": [
+      "call",
+      "call him",
+      "phone him",
+      "dial him",
+      "कॉल करो",
+      "फोन करो",
+      "அழை",
+      "அவரை அழை"
+    ],
+    "genericSms": [
+      "send sms",
+      "send him",
+      "sms him",
+      "send a message",
+      "send message",
+      "remind him",
+      "SMS அனுப்பு",
+      "செய்தி அனுப்பு",
+      "SMS भेजो"
+    ]
+  },
+  "languageCommands": [
+    "speak in english",
+    "speak english",
+    "reply in english",
+    "answer in english",
+    "respond in english",
+    "read in english",
+    "switch to english",
+    "tell me in english",
+    "english please",
+    "speak in English",
+    "speak English",
+    "reply in English",
+    "answer in English",
+    "respond in English",
+    "read in English",
+    "switch to English",
+    "tell me in English",
+    "English please"
+  ],
+  "autoLanguageCommands": [
+    "auto detect language",
+    "auto language",
+    "switch to auto",
+    "detect language automatically",
+    "हर सवाल की भाषा में बोलो",
+    "தானாக மொழியைத் தேர்ந்தெடு"
+  ]
+}

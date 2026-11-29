@@ -1,0 +1,7 @@
+import fs from 'node:fs/promises';
+const assets={};for(const [route,file,type]of [['/','web/index.html','text/html'],['/style.css','web/style.css','text/css'],['/app.js','web/app.js','text/javascript'],['/core.js','lib/core.js','text/javascript'],['/speech.js','lib/speech.js','text/javascript'],['/i18n.js','lib/i18n.js','text/javascript'],['/bill-actions.js','lib/bill-actions.js','text/javascript'],['/samples.json','web/samples.json','application/json'],['/logo.svg','brand/accesssaathi-mark.svg','image/svg+xml']])assets[route]={body:await fs.readFile(file,'utf8'),type:type+'; charset=utf-8'};
+assets['/brand-logo.png']={body:(await fs.readFile('brand/accesssaathi-logo.png')).toString('base64'),encoding:'base64',type:'image/png'};
+assets['/sample-bill.pdf']={body:(await fs.readFile('web/sample-bill.pdf')).toString('base64'),encoding:'base64',type:'application/pdf'};
+const packs={};for(const file of await fs.readdir('packs'))if(file.endsWith('.json'))packs[file.slice(0,-5)]=JSON.parse(await fs.readFile('packs/'+file,'utf8'));assets['/packs.json']={body:JSON.stringify(packs),type:'application/json; charset=utf-8'};
+const source=(await fs.readFile('worker/index.js','utf8')).replace('__ASSETS__',()=>JSON.stringify(assets)).replace('__PACKS__',()=>JSON.stringify(packs));
+await fs.mkdir('dist/server',{recursive:true});await fs.mkdir('dist/.openai',{recursive:true});await fs.writeFile('dist/server/index.js',source);await fs.copyFile('.openai/hosting.json','dist/.openai/hosting.json');console.log('Built AccessSaathi Worker and embedded assets.');

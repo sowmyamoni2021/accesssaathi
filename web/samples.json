@@ -1,0 +1,135 @@
+[
+  {
+    "id": "electricity",
+    "title": "Electricity bill",
+    "subtitle": "English document · amount and due date",
+    "language": "en",
+    "amount": "₹840",
+    "due": "5 December 2026",
+    "reference": "DEMO-8042",
+    "actions": [
+      "Pay ₹840 by 5 December 2026 through the utility's official channel."
+    ],
+    "scam": false,
+    "text": "SYNTHETIC DEMO — NOT A REAL BILL\nExample Electricity Service\nCustomer: Lakshmi (fictional)\nReference: DEMO-8042\nAmount payable: INR 840\nDue date: 5 December 2026\nPay through the official utility channel. This sample contains no payment link.",
+    "replies": {
+      "en": {
+        "explain": "This sample electricity bill is for 840 rupees. Pay by 5 December 2026 through the utility’s official channel. Would you like the amount or date again?",
+        "amount": "The amount on this sample bill is 840 rupees.",
+        "due_date": "This sample bill is due on 5 December 2026. Pay through the utility’s official channel.",
+        "share_summary": "I can prepare a summary: sample electricity bill, 840 rupees, due 5 December 2026. Say yes to prepare it, or no to cancel.",
+        "next_steps": "Pay 840 rupees by 5 December 2026 through the utility’s official channel. I have not made a payment.",
+        "amount_due_date": "Pay 840 rupees by 5 December 2026.",
+        "document_type": "This is a fictional sample electricity bill.",
+        "clarify": "For this sample, I can answer the amount, due date, next step or scam warning signs. Please ask one of those questions. I have not taken any action."
+      },
+      "hi": {
+        "explain": "यह नमूना बिजली का बिल 840 रुपये का है। आखिरी तारीख 5 दिसंबर 2026 है। बिजली कंपनी के आधिकारिक तरीके से भुगतान करिए। रकम या तारीख फिर से सुननी है?",
+        "amount": "इस नमूने के बिल की रकम 840 रुपये है।",
+        "due_date": "इस नमूने के बिल की आखिरी तारीख 5 दिसंबर 2026 है। बिजली कंपनी के आधिकारिक तरीके से भुगतान करिए।",
+        "share_summary": "मैं यह सारांश तैयार कर सकता हूँ: नमूना बिजली बिल, 840 रुपये, आखिरी तारीख 5 दिसंबर 2026। तैयार करने के लिए हाँ, रद्द करने के लिए नहीं कहिए।",
+        "next_steps": "5 दिसंबर 2026 तक बिजली कंपनी के आधिकारिक तरीके से 840 रुपये भरिए। मैंने भुगतान नहीं किया है।",
+        "amount_due_date": "5 दिसंबर 2026 तक 840 रुपये भरने हैं।",
+        "document_type": "यह काल्पनिक नमूना बिजली का बिल है।",
+        "clarify": "इस नमूने की रकम, आखिरी तारीख, अगला कदम या धोखाधड़ी के संकेत पूछ सकते हैं। इनमें से कोई सवाल पूछिए। मैंने कोई कार्रवाई नहीं की है।"
+      },
+      "ta": {
+        "explain": "இந்த மாதிரி மின்சார bill 840 ரூபாய். கடைசி நாள் 5 டிசம்பர் 2026. மின்சார வாரியத்தின் அதிகாரப்பூர்வ வழியில் கட்டுங்க. தொகை அல்லது தேதி மறுபடியும் சொல்லவா?",
+        "amount": "இந்த மாதிரி bill தொகை 840 ரூபாய்.",
+        "due_date": "இந்த மாதிரி bill கட்ட கடைசி நாள் 5 டிசம்பர் 2026. அதிகாரப்பூர்வ வழியில் கட்டுங்க.",
+        "share_summary": "மாதிரி மின்சார bill, 840 ரூபாய், கடைசி நாள் 5 டிசம்பர் 2026 என்று சுருக்கம் தயார் பண்ணலாம். ஆமா அல்லது வேண்டாம் சொல்லுங்க.",
+        "next_steps": "5 டிசம்பர் 2026-க்குள் அதிகாரப்பூர்வ வழியில் 840 ரூபாய் கட்டுங்க. நான் பணம் செலுத்தல.",
+        "amount_due_date": "5 டிசம்பர் 2026-க்குள் 840 ரூபாய் கட்டணும்.",
+        "document_type": "இது கற்பனை மாதிரி மின்சார bill.",
+        "clarify": "இந்த மாதிரியின் தொகை, கடைசி நாள், அடுத்த செயல் அல்லது மோசடி அறிகுறிகள் பற்றிக் கேட்கலாம். இதில் ஒரு கேள்வி கேளுங்க. நான் எந்தச் செயலும் செய்யல."
+      }
+    }
+  },
+  {
+    "id": "pension",
+    "title": "Pension letter",
+    "subtitle": "Formal Hindi · explain the next step",
+    "language": "hi",
+    "amount": "₹1,500",
+    "due": "10 December 2026",
+    "reference": "DEMO-PEN-1205",
+    "actions": [
+      "Present a life certificate at the named pension service centre by 10 December 2026."
+    ],
+    "scam": false,
+    "text": "काल्पनिक नमूना — वास्तविक सरकारी पत्र नहीं\nउदाहरण पेंशन सेवा केन्द्र\nलाभार्थी: सुनीता देवी (काल्पनिक)\nमासिक पेंशन: 1500 रुपये\nसंदर्भ संख्या: DEMO-PEN-1205\nकृपया 10 दिसंबर 2026 तक इस पत्र में उल्लिखित पेंशन सेवा केन्द्र में जीवन प्रमाण पत्र प्रस्तुत करें। कोई शुल्क या OTP नहीं माँगा गया है।",
+    "replies": {
+      "en": {
+        "explain": "This fictional pension letter says the monthly pension is 1,500 rupees. Submit a life certificate at the pension service centre named in the letter by 10 December 2026. This is a demo, not an official notice.",
+        "amount": "This sample letter lists a monthly pension of 1,500 rupees.",
+        "due_date": "The sample letter asks for the life certificate by 10 December 2026.",
+        "share_summary": "I can prepare the sample letter’s summary to share. Say yes to prepare it. Nothing will be sent automatically.",
+        "next_steps": "Submit a life certificate at the pension service centre named in this sample letter by 10 December 2026. No certificate has been submitted by this app.",
+        "amount_due_date": "The monthly pension listed is 1,500 rupees. The letter asks for a life certificate by 10 December 2026.",
+        "document_type": "This is a fictional sample pension letter.",
+        "clarify": "For this sample, I can answer the amount, due date, next step or scam warning signs. Please ask one of those questions. I have not taken any action."
+      },
+      "hi": {
+        "explain": "इस नमूना पत्र में महीने की पेंशन 1,500 रुपये लिखी है। 10 दिसंबर 2026 तक पत्र में बताए पेंशन सेवा केन्द्र में जीवन प्रमाण पत्र जमा करना है। यह अभ्यास का नमूना है, सरकारी सूचना नहीं।",
+        "amount": "इस नमूना पत्र में महीने की पेंशन 1,500 रुपये लिखी है।",
+        "due_date": "इस नमूना पत्र में 10 दिसंबर 2026 तक जीवन प्रमाण पत्र जमा करने को कहा गया है।",
+        "share_summary": "मैं पत्र का सारांश साझा करने के लिए तैयार कर सकता हूँ। हाँ या नहीं कहिए। कोई संदेश अपने आप नहीं भेजा जाएगा।",
+        "next_steps": "10 दिसंबर 2026 तक नमूना पत्र में बताए पेंशन सेवा केन्द्र में जीवन प्रमाण पत्र जमा करिए। इस ऐप ने कोई प्रमाण पत्र जमा नहीं किया है।",
+        "amount_due_date": "महीने की पेंशन 1,500 रुपये लिखी है। 10 दिसंबर 2026 तक जीवन प्रमाण पत्र जमा करना है।",
+        "document_type": "यह काल्पनिक नमूना पेंशन का पत्र है।",
+        "clarify": "इस नमूने की रकम, आखिरी तारीख, अगला कदम या धोखाधड़ी के संकेत पूछ सकते हैं। इनमें से कोई सवाल पूछिए। मैंने कोई कार्रवाई नहीं की है।"
+      },
+      "ta": {
+        "explain": "இந்த மாதிரி கடிதத்தில் மாத பென்ஷன் 1,500 ரூபாய் என்று இருக்கு. 10 டிசம்பர் 2026-க்குள் கடிதத்தில் சொன்ன சேவை மையத்தில் உயிர்வாழ் சான்றிதழ் கொடுக்கணும். இது மாதிரி கடிதம்தான், அரசு அறிவிப்பு இல்லை.",
+        "amount": "இந்த மாதிரி கடிதத்தில் மாத பென்ஷன் 1,500 ரூபாய்.",
+        "due_date": "இந்த மாதிரி கடிதப்படி 10 டிசம்பர் 2026-க்குள் சான்றிதழ் கொடுக்கணும்.",
+        "share_summary": "கடிதத்தின் சுருக்கத்தைப் பகிரத் தயார் பண்ணவா? ஆமா அல்லது வேண்டாம் சொல்லுங்க. தானாக செய்தி அனுப்ப மாட்டேன்.",
+        "next_steps": "10 டிசம்பர் 2026-க்குள் இந்த மாதிரி கடிதத்தில் சொன்ன மையத்தில் உயிர்வாழ் சான்றிதழ் கொடுங்க. இந்தச் செயலி எந்தச் சான்றிதழையும் சமர்ப்பிக்கல.",
+        "amount_due_date": "மாத பென்ஷன் 1,500 ரூபாய். 10 டிசம்பர் 2026-க்குள் உயிர்வாழ் சான்றிதழ் கொடுக்கணும்.",
+        "document_type": "இது கற்பனை மாதிரி பென்ஷன் கடிதம்.",
+        "clarify": "இந்த மாதிரியின் தொகை, கடைசி நாள், அடுத்த செயல் அல்லது மோசடி அறிகுறிகள் பற்றிக் கேட்கலாம். இதில் ஒரு கேள்வி கேளுங்க. நான் எந்தச் செயலும் செய்யல."
+      }
+    }
+  },
+  {
+    "id": "scam",
+    "title": "Suspicious bank SMS",
+    "subtitle": "English message · check scam signals",
+    "language": "en",
+    "amount": null,
+    "due": null,
+    "reference": null,
+    "scam": true,
+    "actions": [
+      "Do not share an OTP or open the link.",
+      "Check with the bank using an independently verified official channel."
+    ],
+    "text": "SYNTHETIC SCAM EXAMPLE — DO NOT ACT\nURGENT: Your bank KYC expires in 10 minutes. Account will be BLOCKED. Open hxxps://bank-verify.example and share your OTP now to avoid suspension. This is a fictional message and .example is a reserved example domain.",
+    "replies": {
+      "en": {
+        "explain": "This sample message has scam warning signs: pressure to act immediately, an unverified link, and a request for an OTP. Do not share an OTP or open the link. Check with the bank through an independently verified official channel.",
+        "scam_check": "This sample message has scam warning signs: urgent threats, an unverified link, and a request for an OTP. Do not share an OTP or open the link. Verify with the bank independently.",
+        "next_steps": "Do not open the link or share an OTP. Contact the bank through an independently verified official channel.",
+        "amount_due_date": "This message does not state a verified bill amount or due date.",
+        "document_type": "This is a fictional sample suspicious bank SMS.",
+        "clarify": "For this sample, I can answer the amount, due date, next step or scam warning signs. Please ask one of those questions. I have not taken any action."
+      },
+      "hi": {
+        "explain": "इस नमूना संदेश में धोखाधड़ी के संकेत हैं: तुरंत कार्रवाई का दबाव, अनजान link और OTP की माँग। OTP मत बताइए और link मत खोलिए। बैंक के आधिकारिक तरीके से अलग से जाँच करिए।",
+        "scam_check": "इस नमूना संदेश में धोखाधड़ी के संकेत हैं: धमकी, अनजान link और OTP की माँग। OTP मत बताइए। बैंक के आधिकारिक तरीके से अलग से जाँच करिए।",
+        "next_steps": "link मत खोलिए और OTP मत बताइए। बैंक के आधिकारिक तरीके से अलग से संपर्क करके जाँच करिए।",
+        "amount_due_date": "इस संदेश में जाँची हुई बिल की रकम या आखिरी तारीख नहीं है।",
+        "document_type": "यह काल्पनिक नमूना संदिग्ध बैंक SMS है।",
+        "clarify": "इस नमूने की रकम, आखिरी तारीख, अगला कदम या धोखाधड़ी के संकेत पूछ सकते हैं। इनमें से कोई सवाल पूछिए। मैंने कोई कार्रवाई नहीं की है।"
+      },
+      "ta": {
+        "explain": "இந்த மாதிரி செய்தியில் மோசடி அறிகுறிகள் இருக்கு: உடனே செய்யச் சொல்லும் மிரட்டல், தெரியாத link, OTP கேட்பது. OTP சொல்லாதீங்க. link திறக்காதீங்க. வங்கியின் அதிகாரப்பூர்வ வழியில் தனியாகச் சரிபாருங்க.",
+        "scam_check": "இந்த மாதிரி செய்தியில் மிரட்டல், தெரியாத link, OTP கேட்பது போன்ற மோசடி அறிகுறிகள் இருக்கு. OTP சொல்லாதீங்க. வங்கியிடம் அதிகாரப்பூர்வ வழியில் தனியாகச் சரிபாருங்க.",
+        "next_steps": "link திறக்காதீங்க. OTP சொல்லாதீங்க. வங்கியின் அதிகாரப்பூர்வ வழியில் தனியாகத் தொடர்புகொண்டு சரிபாருங்க.",
+        "amount_due_date": "இந்தச் செய்தியில் சரிபார்க்கப்பட்ட bill தொகையோ கடைசி நாளோ இல்லை.",
+        "document_type": "இது கற்பனை மாதிரி சந்தேகமான வங்கி SMS.",
+        "clarify": "இந்த மாதிரியின் தொகை, கடைசி நாள், அடுத்த செயல் அல்லது மோசடி அறிகுறிகள் பற்றிக் கேட்கலாம். இதில் ஒரு கேள்வி கேளுங்க. நான் எந்தச் செயலும் செய்யல."
+      }
+    }
+  }
+]
