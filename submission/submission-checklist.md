@@ -10,7 +10,7 @@ Deadline provided by the organiser: 30 November, 11:59 pm. The supplied requirem
 - [x] Clean-copy Node startup checked with no .env or secret variables: main screen and sample assets served, live AI reports false.
 - [x] 32 automated tests passed.
 - [x] Docker Compose built and started successfully on Apple silicon. Container healthy; port 3000 serves the main screen (HTTP 200), no API key present, live AI false. Main screen and sample selector verified in browser.
-- [ ] Publish to the intended public GitHub repository and verify a fresh clone using Docker. Repository URL is still required; the connected account has no existing AccessSaathi repository.
+- [x] Published public code: https://github.com/sowmyamoni2021/accesssaathi . A fresh public clone built and started with Docker; healthy on port 3000, HTTP 200, no API key or .env file present. All 32 tests passed after the documented build step.
 
 ## Required 2: YouTube demo
 - [x] Updated 2:45 demo-script.md, visibly using actual Wispr Flow and the bill-to-SMS task.
@@ -22,7 +22,7 @@ Deadline provided by the organiser: 30 November, 11:59 pm. The supplied requirem
 - [x] Problem, solution, initial users, historical audience-size context, dependencies, cost/outage fallbacks and launch plan covered.
 - [x] Historical 4.8 million blindness estimate attributed to the national survey (PLOS ONE 2022, doi:10.1371/journal.pone.0271736); not presented as current TAM or validated customer demand.
 - [x] Full deck rendered and visually reviewed; launch slide spacing repaired.
-- [ ] Owner's final content review.
+- [ ] Owner's final content review. The PDF is delivered separately in the submission pack; it is not required for Docker startup.
 
 ## Optional live link
 https://accesssaathi-bharat.sowmyamoni.chatgpt.site/
